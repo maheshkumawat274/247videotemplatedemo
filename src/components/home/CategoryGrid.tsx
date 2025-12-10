@@ -2,11 +2,12 @@
 import { motion } from "framer-motion";
 import { useAppContext } from "../../context/AppContextValue";
 import { categories } from "../types/Data";
+import type { Category } from "../types";
 
 export const CategoryGrid = () => {
     const { darkMode, setSelectedCategory, setCurrentPage } = useAppContext();
 
-    const handleCategoryClick = (category) => {
+    const handleCategoryClick = (category: Category) => {
         setSelectedCategory(category);
         setCurrentPage('templates');
     };

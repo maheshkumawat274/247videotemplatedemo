@@ -54,13 +54,13 @@ export const SlideThumbnail = ({
 
       // 👍 Correct: react HTML drag events allowed with motion.div
       draggable
-      onDragStart={(e) => onDragStart?.(e, index)}
+      onDragStart={(e) => onDragStart?.(e as unknown as DragEvent<HTMLDivElement>, index)}
       onDragOver={(e) => {
         e.preventDefault();
         onDragOver?.(e);
       }}
-      onDrop={(e) => onDrop?.(e, index)}
-      onDragEnd={(e) => onDragEnd?.(e)}
+      onDrop={(e) => onDrop?.(e as unknown as DragEvent<HTMLDivElement>, index)}
+      onDragEnd={(e) => onDragEnd?.(e as unknown as DragEvent<HTMLDivElement>)}
 
       onClick={() => onSelect?.(slide)}
       className={`cursor-pointer p-3 rounded-xl mb-2 transition-all duration-200 border-2 ${

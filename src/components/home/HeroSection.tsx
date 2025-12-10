@@ -31,20 +31,22 @@ import { useAppContext } from "../../context/AppContextValue";
                                 Drag, drop, customize, and share in minutes.
                             </p>
                             <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-                                <motion.button
+                                <motion.a
+                                    href="#templates"
                                     whileHover={{ scale: 1.05, boxShadow: '0 20px 40px rgba(147, 51, 234, 0.3)' }}
                                     whileTap={{ scale: 0.95 }}
                                     className="px-8 py-4 bg-gradient-to-r from-purple-600 to-pink-600 text-white rounded-full text-lg font-semibold shadow-lg"
                                 >
                                     Browse Templates →
-                                </motion.button>
-                                <motion.button
+                                </motion.a>
+                                <motion.a
+                                    href="#tempaltes"
                                     whileHover={{ scale: 1.05 }}
                                     whileTap={{ scale: 0.95 }}
                                     className={`px-8 py-4 ${darkMode ? 'bg-gray-800 text-white' : 'bg-gray-100 text-gray-900'} rounded-full text-lg font-semibold`}
                                 >
                                     Watch Demo
-                                </motion.button>
+                                </motion.a>
                             </div>
                         </motion.div>
                         
